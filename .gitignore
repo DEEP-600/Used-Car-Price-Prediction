@@ -1,0 +1,7 @@
+data/raw/
+data/processed/
+*.csv
+*.zip
+*.parquet
+__pycache__/
+*.pkl
