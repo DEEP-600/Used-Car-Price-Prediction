@@ -1,7 +1,10 @@
-data/raw/
-data/processed/
+# Ignore large files
 *.csv
 *.zip
-*.parquet
-__pycache__/
-*.pkl
+*.part
+
+# Ignore ALL notebooks except clean ones
+*.ipynb
+!UsedCarPricePred/notebooks/EDA_clean.ipynb
+Used-Car-Price-Prediction.git/
+bfg.jar
